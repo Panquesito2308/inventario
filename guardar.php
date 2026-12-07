@@ -1,6 +1,7 @@
 <?php
 
 require_once __DIR__ . '/config/conexion.php';
+require_once __DIR__ . '/src/validaciones.php';
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: index.php');
@@ -15,7 +16,7 @@ if ($nombre === '' || $cantidad === '') {
     exit;
 }
 
-if (!is_numeric($cantidad)) {
+if (!validarCantidadProducto($cantidad)) {
     header('Location: index.php?estado=cantidad_invalida');
     exit;
 }
