@@ -27,7 +27,7 @@ $estado = $_GET['estado'] ?? '';
         content="width=device-width, initial-scale=1.0"
     >
 
-    <title>INVENTARIO</title>
+    <title>CONTROL DE INVENTARIO</title>
 
     <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -37,10 +37,10 @@ $estado = $_GET['estado'] ?? '';
         <div class="contenido-encabezado">
             <p class="etiqueta">GPDS</p>
 
-            <h1>INVENTARIO</h1>
+            <h1>CONTROL DE INVENTARIO</h1>
 
             <p>
-                Registro y consulta de productos
+                Administración y control de productos
             </p>
         </div>
     </header>
@@ -102,7 +102,7 @@ $estado = $_GET['estado'] ?? '';
                 </div>
 
                 <button type="submit">
-                    Registrar producto
+                    Agregar al inventario
                 </button>
             </form>
         </section>
