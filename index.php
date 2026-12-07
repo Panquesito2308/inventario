@@ -65,12 +65,11 @@ $estado = $_GET['estado'] ?? '';
                 </div>
             <?php endif; ?>
 
-            <?php if ($estado === 'cantidad_invalida'): ?>
-                <div class="mensaje error">
-                    La cantidad debe ser un número.
-                </div>
-            <?php endif; ?>
-
+           <?php if ($estado === 'cantidad_invalida'): ?>
+    <div class="mensaje error">
+        La cantidad debe ser un número entero mayor o igual a cero.
+    </div>
+<?php endif; ?>
             <form action="guardar.php" method="POST">
                 <div class="campo">
                     <label for="nombre">
@@ -92,13 +91,15 @@ $estado = $_GET['estado'] ?? '';
                         Cantidad
                     </label>
 
-                    <input
-                        type="number"
-                        id="cantidad"
-                        name="cantidad"
-                        placeholder="Ejemplo: 10"
-                        required
-                    >
+                  <input
+    type="number"
+    id="cantidad"
+    name="cantidad"
+    min="0"
+    step="1"
+    placeholder="Ejemplo: 10"
+    required
+>
                 </div>
 
                 <button type="submit">
